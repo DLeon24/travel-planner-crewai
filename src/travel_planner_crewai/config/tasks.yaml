@@ -1,0 +1,40 @@
+cultural_task:
+  description: >
+    Research and list at least 5 cultural attractions and must-do activities based on this request: "{trip_request}".
+    For each one, provide a short description and why it is relevant.
+  expected_output: >
+    'A bulleted list of cultural attractions with descriptions.'
+  agent: cultural_expert_agent
+
+gastronomy_task:
+  description: >
+    Find and recommend 5 must-try dining experiences aligned with the request: "{trip_request}".
+    Include a mix of restaurants and authentic local food.
+  expected_output: >
+    'A list of 5 food recommendations, each with a justification for why it is a must-visit.'
+  agent: local_gourmet_agent
+
+logistics_task:
+  description: >
+    Find flight options (if applicable) and at least 3 accommodation suggestions (hotels, Airbnb, etc.) that match the request: "{trip_request}".
+    Consider budget and location.
+  expected_output: >
+    'A summary of flight options and a list of 3 accommodation suggestions with pros and cons.'
+  agent: logistics_agent
+
+itinerary_task:
+  description: >
+    Using information from the culture, gastronomy, and logistics tasks, create a complete and structured day-by-day itinerary.
+    Ensure the flow is logical and timing is realistic.
+  expected_output: >
+    'A detailed Markdown itinerary organized by days, including activities, meals, and logistics notes.'
+  agent: itinerary_planner_agent
+
+final_writing_task:
+  description: >
+    Take the detailed itinerary and rewrite it in an engaging narrative format.
+    Start with an exciting introduction, then summarize the plan in a readable way, and conclude with traveler tips.
+    The tone should be inspiring and friendly.
+  expected_output: >
+    'A final Markdown text, beautifully written, presenting the complete travel plan in a captivating way.'
+  agent: travel_writer_agent
